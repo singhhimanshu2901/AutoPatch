@@ -4,7 +4,7 @@ An autonomous, **100% free open-source AI agent** that scans GitHub repositories
 
 ---
 
-## 🏗️ 100% Free Architecture Stack
+## 🏗️ 100% Free Architecture Stack 
 
 | Component | Technology | Cost | Description |
 | :--- | :--- | :--- | :--- |
